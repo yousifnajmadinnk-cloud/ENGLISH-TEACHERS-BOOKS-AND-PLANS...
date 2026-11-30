@@ -1,0 +1,1589 @@
+<!DOCTYPE html>
+<html lang="ku" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>English Teachers books and Plans</title>
+  <meta name="theme-color" content="#1e293b" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --primary: #1e293b;
+      --primary-hover: #0f172a;
+      --secondary: #c25934;
+      --secondary-hover: #a64625;
+      --tertiary: #2f6f4e;
+      --tertiary-hover: #23563b;
+      --neutral: #64748b;
+      --bg-page: #eef3f9;
+      --bg-card: #ffffff;
+      --bg-soft: #f8fafc;
+      --border: #dbe3ee;
+      --text-main: #0f172a;
+      --text-muted: #64748b;
+      --radius-lg: 16px;
+      --radius-md: 12px;
+      --radius-sm: 8px;
+      --shadow: 0 8px 24px rgba(30, 41, 59, 0.06);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: 'Noto Sans Arabic', 'Inter', sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      line-height: 1.6;
+    }
+
+    .top-bar {
+      background: var(--bg-card);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+
+    .brand-area { display: flex; align-items: center; gap: 10px; }
+
+    .brand-badge {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background: var(--primary);
+      color: #ffffff;
+      font-family: 'Inter', sans-serif;
+      font-weight: 700;
+      display: grid;
+      place-items: center;
+      font-size: 16px;
+    }
+
+    .app-title {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .app-subtitle {
+      margin: 2px 0 0;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .header-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+
+    .container {
+      max-width: 1040px;
+      margin: 22px auto;
+      padding: 0 16px 32px;
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      box-shadow: var(--shadow);
+    }
+
+    .section-top-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .section-header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .section-header h2 { margin: 0; font-size: 19px; }
+
+    .step-pill {
+      background: var(--primary);
+      color: #ffffff;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .step-pill.tertiary { background: var(--tertiary); }
+    .step-pill.secondary { background: var(--secondary); }
+
+    .muted-text { color: var(--text-muted); margin: 0 0 16px; }
+    .muted-text.small { font-size: 13px; margin-bottom: 12px; }
+
+    .stage-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 14px;
+    }
+
+    .stage-card {
+      border: 2px solid var(--border);
+      background: var(--bg-soft);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      text-align: inherit;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .stage-card:hover {
+      border-color: var(--primary);
+      transform: translateY(-2px);
+      background: #e9eff7;
+    }
+
+    .stage-num {
+      font-family: 'Inter', sans-serif;
+      font-size: 26px;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .stage-label { font-weight: 700; font-size: 16px; margin-top: 4px; }
+
+    .stage-meta {
+      font-family: 'Inter', sans-serif;
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    .mode-switcher {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .mode-tab {
+      border: 2px solid var(--border);
+      background: var(--bg-soft);
+      color: var(--text-main);
+      border-radius: var(--radius-md);
+      padding: 12px 14px;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: all 0.15s ease;
+      font-family: inherit;
+    }
+
+    .mode-tab.active {
+      border-color: var(--primary);
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    .mode-tab.active.plan-tab {
+      border-color: var(--tertiary);
+      background: var(--tertiary);
+    }
+
+    .mode-tab.active.cal-tab {
+      border-color: var(--secondary);
+      background: var(--secondary);
+    }
+
+    .selectors-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .form-group { display: flex; flex-direction: column; gap: 6px; }
+
+    .form-group label {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-main);
+    }
+
+    .form-group select,
+    .form-group input,
+    .guide-textarea {
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      font-size: 14px;
+      font-family: inherit;
+      background: #ffffff;
+    }
+
+    .books-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 14px;
+    }
+
+    .book-card {
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      background: var(--bg-soft);
+    }
+
+    .book-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 8px;
+    }
+
+    .book-code {
+      font-family: 'Inter', sans-serif;
+      font-weight: 700;
+      font-size: 13px;
+      background: var(--primary);
+      color: #ffffff;
+      padding: 4px 10px;
+      border-radius: 6px;
+    }
+
+    .book-code.secondary-bg { background: var(--secondary); }
+    .book-code.tertiary-bg { background: var(--tertiary); }
+
+    .status-tag { font-size: 12px; color: var(--neutral); font-weight: 600; }
+    .status-tag.ready { color: var(--tertiary); }
+
+    .book-card h3 {
+      margin: 0 0 4px;
+      font-family: 'Inter', sans-serif;
+      font-size: 16px;
+    }
+
+    .book-controls { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+
+    .btn {
+      border: none;
+      border-radius: var(--radius-sm);
+      padding: 9px 14px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      font-family: inherit;
+      transition: background 0.15s ease;
+    }
+
+    .btn-sm { padding: 7px 11px; font-size: 12px; }
+    .btn-primary { background: var(--primary); color: #ffffff; }
+    .btn-primary:hover { background: var(--primary-hover); }
+    .btn-secondary { background: var(--secondary); color: #ffffff; }
+    .btn-secondary:hover { background: var(--secondary-hover); }
+    .btn-tertiary { background: var(--tertiary); color: #ffffff; }
+    .btn-tertiary:hover { background: var(--tertiary-hover); }
+    .btn-outline { background: #ffffff; color: var(--primary); border: 1px solid var(--border); }
+    .btn-outline:hover { background: var(--bg-soft); }
+
+    .viewer-box {
+      margin-top: 16px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      background: #ffffff;
+    }
+
+    .viewer-box.datashow-mode {
+      position: fixed;
+      inset: 0;
+      margin: 0;
+      border-radius: 0;
+      z-index: 70;
+      background: #0f172a;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .viewer-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 10px 14px;
+      background: var(--bg-soft);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .viewer-box.datashow-mode .viewer-header {
+      background: #1e293b;
+      color: #ffffff;
+      border-bottom-color: #334155;
+    }
+
+    .viewer-body { padding: 12px; min-height: 180px; }
+    .viewer-body iframe { width: 100%; height: 380px; border: none; }
+    .viewer-body img { max-width: 100%; border-radius: var(--radius-sm); display: block; margin: 0 auto; }
+
+    .viewer-box.datashow-mode .viewer-body {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 8px;
+    }
+
+    .viewer-box.datashow-mode .viewer-body iframe {
+      height: calc(100vh - 64px);
+    }
+
+    .viewer-box.datashow-mode .viewer-body img {
+      max-height: calc(100vh - 64px);
+      width: auto;
+    }
+
+    .panel-box {
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      background: var(--bg-soft);
+      padding: 16px;
+      margin-top: 14px;
+    }
+
+    .panel-box h3 {
+      margin: 0 0 8px;
+      font-size: 16px;
+      color: var(--primary);
+    }
+
+    .chips-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 10px 0 12px;
+    }
+
+    .aid-chip {
+      border: 1.5px solid var(--border);
+      background: #ffffff;
+      color: var(--text-main);
+      border-radius: 999px;
+      padding: 7px 13px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      font-family: 'Inter', 'Noto Sans Arabic', sans-serif;
+      transition: all 0.15s ease;
+    }
+
+    .aid-chip.selected {
+      border-color: var(--tertiary);
+      background: var(--tertiary);
+      color: #ffffff;
+    }
+
+    .add-aid-row {
+      display: flex;
+      gap: 8px;
+      max-width: 420px;
+    }
+
+    .add-aid-row input {
+      flex: 1;
+      padding: 8px 12px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      font-size: 13px;
+    }
+
+    .guide-textarea {
+      width: 100%;
+      min-height: 110px;
+      font-family: 'Inter', sans-serif;
+      font-size: 13px;
+      direction: ltr;
+      text-align: left;
+      margin-top: 8px;
+    }
+
+    .calendar-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+      background: #ffffff;
+      margin-top: 10px;
+    }
+
+    .calendar-table th,
+    .calendar-table td {
+      border: 1px solid var(--border);
+      padding: 8px 10px;
+      text-align: left;
+    }
+
+    .calendar-table th {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    .calendar-table input {
+      width: 100%;
+      border: 1px solid #e2e8f0;
+      border-radius: 6px;
+      padding: 5px 8px;
+      font-size: 13px;
+      font-family: inherit;
+    }
+
+    .plan-top-controls {
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 14px;
+      margin-bottom: 16px;
+    }
+
+    .time-date-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .mini-field { display: flex; flex-direction: column; gap: 4px; }
+    .mini-field label { font-size: 12px; font-weight: 600; color: var(--text-muted); }
+
+    .mini-field input {
+      padding: 7px 10px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      font-size: 13px;
+      background: #ffffff;
+    }
+
+    .plan-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+
+    .plan-sheet {
+      border: 1px solid #cbd5e1;
+      border-radius: var(--radius-md);
+      padding: 18px;
+      background: #ffffff;
+    }
+
+    .plan-banner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 2px solid var(--primary);
+      padding-bottom: 10px;
+      margin-bottom: 14px;
+    }
+
+    .plan-banner h2 {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      font-size: 18px;
+      color: var(--primary);
+    }
+
+    .plan-tag {
+      background: var(--secondary);
+      color: #ffffff;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 10px;
+      margin-bottom: 14px;
+      font-size: 14px;
+    }
+
+    .meta-item {
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 12px;
+    }
+
+    .editable-blank {
+      display: inline-block;
+      min-width: 120px;
+      border-bottom: 1px dashed #94a3b8;
+      padding: 0 4px;
+      outline: none;
+    }
+
+    .aim-materials-box {
+      background: var(--bg-soft);
+      border-left: 4px solid var(--tertiary);
+      padding: 10px 14px;
+      border-radius: 6px;
+      margin-bottom: 14px;
+      font-size: 14px;
+    }
+
+    .aim-materials-box p { margin: 4px 0; }
+
+    .stages-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+    }
+
+    .stages-table th,
+    .stages-table td {
+      border: 1px solid #cbd5e1;
+      padding: 10px;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    .stages-table th {
+      background: var(--primary);
+      color: #ffffff;
+      font-weight: 600;
+    }
+
+    .single-line-note {
+      margin-top: 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      border-bottom: 1.5px solid #334155;
+      padding-bottom: 4px;
+      font-size: 14px;
+    }
+
+    .single-line-note input {
+      flex: 1;
+      border: none;
+      outline: none;
+      font-size: 14px;
+      font-family: inherit;
+      background: transparent;
+    }
+
+    .app-footer {
+      text-align: center;
+      padding: 16px;
+      color: var(--text-muted);
+      font-size: 13px;
+    }
+
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.55);
+      display: grid;
+      place-items: center;
+      z-index: 80;
+      padding: 16px;
+    }
+
+    .modal-card {
+      background: #ffffff;
+      border-radius: var(--radius-lg);
+      max-width: 440px;
+      width: 100%;
+      padding: 20px;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+    }
+
+    .modal-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+    }
+
+    .modal-header h3 { margin: 0; font-family: 'Inter', sans-serif; }
+
+    .owner-profile { display: flex; align-items: center; gap: 14px; }
+
+    .owner-photo {
+      width: 82px;
+      height: 82px;
+      object-fit: cover;
+      border-radius: 12px;
+      border: 2px solid var(--primary);
+    }
+
+    .owner-details h4 { margin: 0 0 6px; font-size: 16px; }
+    .owner-details p { margin: 3px 0; font-size: 13px; }
+
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--primary);
+      color: #ffffff;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      z-index: 90;
+    }
+
+    .hidden { display: none !important; }
+
+    @media print {
+      .no-print, .top-bar, #slide-1, #slide-2, .app-footer { display: none !important; }
+      body { background: #ffffff; }
+      .container { margin: 0; padding: 0; max-width: 100%; }
+      .card, .plan-sheet { border: none; box-shadow: none; padding: 0; }
+    }
+  </style>
+</head>
+<body>
+  <header class="top-bar no-print">
+    <div class="brand-area">
+      <div class="brand-badge">ET</div>
+      <div class="brand-text">
+        <h1 class="app-title" dir="ltr">English Teachers books and Plans</h1>
+        <p id="brand-subtitle" class="app-subtitle">پرۆگرامی Sunrise • هەرێمی کوردستان</p>
+      </div>
+    </div>
+
+    <div class="header-actions">
+      <button id="lang-toggle-btn" class="btn btn-outline" type="button" onclick="toggleLanguage()">English</button>
+      <button id="share-app-btn" class="btn btn-secondary" type="button" onclick="shareApp()">هاوبەشکردنی بەرنامە</button>
+      <button id="owner-btn" class="btn btn-primary" type="button" onclick="openOwnerModal()">Account Owner</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- SLIDE 1 -->
+    <section id="slide-1" class="card">
+      <div class="section-header">
+        <span id="slide1-badge" class="step-pill">سڵایدی ١</span>
+        <h2 id="slide1-title">هەڵبژاردنی قۆناغی خوێندن</h2>
+      </div>
+      <p id="slide1-desc" class="muted-text">قۆناغێک هەڵبژێرە بۆ کردنەوەی کتێبەکان و سیستەمی پلاندانانی Sunrise.</p>
+
+      <div class="stage-grid">
+        <button type="button" class="stage-card" onclick="enterStage('1-6')">
+          <div class="stage-num">1–6</div>
+          <div class="stage-label" data-i18n="stage_1_6">پۆلی ١ تا ٦</div>
+          <div class="stage-meta">Unit 1 – Unit 18 • S.B, A.B, T.B</div>
+        </button>
+
+        <button type="button" class="stage-card" onclick="enterStage('7-9')">
+          <div class="stage-num">7–9</div>
+          <div class="stage-label" data-i18n="stage_7_9">پۆلی ٧ تا ٩</div>
+          <div class="stage-meta">Welcome + Unit 1–18 • S.B, A.B, T.B</div>
+        </button>
+
+        <button type="button" class="stage-card" onclick="enterStage('10-12')">
+          <div class="stage-num">10–12</div>
+          <div class="stage-label" data-i18n="stage_10_12">پۆلی ١٠ تا ١٢</div>
+          <div class="stage-meta">G10: W+10U • G11-12: 8U • S.B, A.B, T.B</div>
+        </button>
+      </div>
+    </section>
+
+    <!-- SLIDE 2 -->
+    <section id="slide-2" class="card hidden">
+      <div class="section-top-row">
+        <div class="section-header">
+          <span id="slide2-badge" class="step-pill tertiary">سڵایدی ٢</span>
+          <h2 id="slide2-title">قۆناغی ١–٦ • کتێبەکان و پلاندانان</h2>
+        </div>
+        <button id="back-stage-btn" type="button" class="btn btn-sm btn-outline" onclick="goToSlide(1)">← گۆڕینی قۆناغ</button>
+      </div>
+
+      <div class="mode-switcher">
+        <button id="tab-books" type="button" class="mode-tab active" onclick="switchSlide2Mode('books')">
+          📚 <span data-i18n="modeBooks">Books (S.B / A.B / T.B)</span>
+        </button>
+        <button id="tab-plan" type="button" class="mode-tab plan-tab" onclick="switchSlide2Mode('plan')">
+          📝 <span data-i18n="modePlan">Plan (Teacher's Book)</span>
+        </button>
+        <button id="tab-calendar" type="button" class="mode-tab cal-tab" onclick="switchSlide2Mode('calendar')">
+          📅 <span data-i18n="modeCalendar">ساڵنامە و پلانی مانگانە</span>
+        </button>
+      </div>
+
+      <!-- MODE A: BOOKS -->
+      <div id="mode-books-panel">
+        <div class="books-grid">
+          <div class="book-card">
+            <div class="book-top">
+              <span class="book-code">S.B</span>
+              <span id="status-SB" class="status-tag">ئامادە بۆ بارکردن</span>
+            </div>
+            <h3>Student Book</h3>
+            <p id="desc-SB" class="muted-text small">کتێبی قوتابی — بینین و پەخشکردن بۆ Data show</p>
+            <div class="book-controls">
+              <label class="btn btn-sm btn-outline">
+                <span class="txt-upload">بارکردن (PDF)</span>
+                <input type="file" accept=".pdf,.doc,.docx,image/*" hidden onchange="handleBookUpload(event, 'SB')" />
+              </label>
+              <button type="button" class="btn btn-sm btn-primary" onclick="viewBook('SB', false)"><span class="txt-view">بینین</span></button>
+              <button type="button" class="btn btn-sm btn-secondary" onclick="viewBook('SB', true)">Data show</button>
+            </div>
+          </div>
+
+          <div class="book-card">
+            <div class="book-top">
+              <span class="book-code secondary-bg">A.B</span>
+              <span id="status-AB" class="status-tag">ئامادە بۆ بارکردن</span>
+            </div>
+            <h3>Activity Book</h3>
+            <p id="desc-AB" class="muted-text small">کتێبی چالاکی — بینین و پەخشکردن بۆ Data show</p>
+            <div class="book-controls">
+              <label class="btn btn-sm btn-outline">
+                <span class="txt-upload">بارکردن (PDF)</span>
+                <input type="file" accept=".pdf,.doc,.docx,image/*" hidden onchange="handleBookUpload(event, 'AB')" />
+              </label>
+              <button type="button" class="btn btn-sm btn-primary" onclick="viewBook('AB', false)"><span class="txt-view">بینین</span></button>
+              <button type="button" class="btn btn-sm btn-secondary" onclick="viewBook('AB', true)">Data show</button>
+            </div>
+          </div>
+
+          <div class="book-card">
+            <div class="book-top">
+              <span class="book-code tertiary-bg">T.B</span>
+              <span id="status-TB" class="status-tag">ئامادە بۆ بارکردن</span>
+            </div>
+            <h3>Teacher's Book</h3>
+            <p id="desc-TB" class="muted-text small">ڕێبەری مامۆستا — بینین و پەخشکردن بۆ Data show</p>
+            <div class="book-controls">
+              <label class="btn btn-sm btn-outline">
+                <span class="txt-upload">بارکردن (PDF)</span>
+                <input type="file" accept=".pdf,.doc,.docx,.txt,image/*" hidden onchange="handleBookUpload(event, 'TB')" />
+              </label>
+              <button type="button" class="btn btn-sm btn-primary" onclick="viewBook('TB', false)"><span class="txt-view">بینین</span></button>
+              <button type="button" class="btn btn-sm btn-secondary" onclick="viewBook('TB', true)">Data show</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="book-viewer-box" class="viewer-box hidden">
+          <div class="viewer-header">
+            <strong id="viewer-title">Book Viewer</strong>
+            <div style="display:flex; gap:6px;">
+              <button type="button" class="btn btn-sm btn-secondary" onclick="toggleDataShow()">Data show Mode</button>
+              <button type="button" class="btn btn-sm btn-outline" onclick="closeViewer()">✕</button>
+            </div>
+          </div>
+          <div id="viewer-content" class="viewer-body"></div>
+        </div>
+      </div>
+
+      <!-- MODE B: PLAN (STAGE T.B + SMART FLOW) -->
+      <div id="mode-plan-panel" class="hidden">
+        <div class="panel-box" style="margin-top:0;">
+          <div class="section-top-row" style="margin-bottom:8px;">
+            <h3 id="stage-tb-heading" style="margin:0;">Teacher's Book (Stage 1–6)</h3>
+            <label class="btn btn-sm btn-outline">
+              <span id="tb-plan-upload-label">بارکردنی T.Bی ئەم قۆناغە (PDF/TXT)</span>
+              <input type="file" accept=".pdf,.doc,.docx,.txt,image/*" hidden onchange="handleBookUpload(event, 'TB')" />
+            </label>
+          </div>
+          <p id="tb-plan-status" class="muted-text small">تەنها ڕێبەری مامۆستای قۆناغی هەڵبژێردراو لێرە بەردەستە بۆ دروستکردنی پلان.</p>
+
+          <div class="selectors-row">
+            <div class="form-group">
+              <label id="lbl-grade" for="grade-select">پۆل (Grade)</label>
+              <select id="grade-select" onchange="onGradeChange()"></select>
+            </div>
+
+            <div class="form-group">
+              <label id="lbl-month" for="month-select">مانگی خوێندن (Month)</label>
+              <select id="month-select" onchange="onMonthChange()"></select>
+            </div>
+
+            <div class="form-group">
+              <label id="lbl-unit" for="unit-select">یەکە (Unit)</label>
+              <select id="unit-select"></select>
+            </div>
+
+            <div class="form-group">
+              <label id="lbl-lesson" for="lesson-input">وانە (Lesson)</label>
+              <input id="lesson-input" type="text" value="Lesson 1" placeholder="Lesson 1" />
+            </div>
+
+            <div class="form-group">
+              <label id="lbl-pages" for="pages-input">ژمارەی پەڕە (Pages)</label>
+              <input id="pages-input" type="text" value="S.B p. 6-7, A.B p. 4" placeholder="S.B p. 6-7" />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label id="lbl-tb-notes">تێبینی یان هەنگاوەکانی ناو Teacher's Book (ئارەزوومەندانە)</label>
+            <textarea id="guide-text-input" class="guide-textarea" placeholder="Paste or type specific Aim, Vocabulary, or T.B activity steps here (optional)..."></textarea>
+          </div>
+        </div>
+
+        <div class="panel-box">
+          <h3 id="lbl-aids-title">هۆکارەکانی فێربوون (Teaching Aids → Materials)</h3>
+          <p id="lbl-aids-desc" class="muted-text small">پەنجە لەسەر هەر هۆکارێک دابنێ تا ڕاستەوخۆ بچێتە ناو خانەی Materialsی پلانەکە:</p>
+          <div id="aids-chips" class="chips-wrap"></div>
+          <div class="add-aid-row">
+            <input id="new-aid-input" type="text" placeholder="زیادکردنی هۆکاری نوێ (نموونە: Realia, Poster)..." onkeydown="if(event.key==='Enter'){event.preventDefault();addCustomAid();}" />
+            <button type="button" class="btn btn-sm btn-tertiary" onclick="addCustomAid()">+ Add</button>
+          </div>
+        </div>
+
+        <div style="margin-top:16px; display:flex; justify-content:flex-end;">
+          <button id="send-to-slide3-btn" type="button" class="btn btn-primary" onclick="generateAndOpenSlide3()">
+            ناردن بۆ سڵایدی ٣ (دروستکردنی پلان) ←
+          </button>
+        </div>
+      </div>
+
+      <!-- MODE C: ACADEMIC CALENDAR & MONTHLY SCHEDULE -->
+      <div id="mode-calendar-panel" class="hidden">
+        <div class="panel-box" style="margin-top:0;">
+          <div class="section-top-row">
+            <h3 style="margin:0;">ساڵنامەی خوێندن، کاتی دەوام و پشووەکانی پەروەردە</h3>
+            <button type="button" class="btn btn-sm btn-tertiary" onclick="saveCalendarData()">پاشەکەوتکردنی ساڵنامە</button>
+          </div>
+          <p class="muted-text small">لەسەر بنەمای ژمارەی ڕۆژەکانی خوێندن و پشووە فەرمییەکان، دابەشکردنی یەکەکان بۆ هەر مانگێک ڕێک بخە تا لە پلانی ڕۆژانەدا بەکاربهێنرێت:</p>
+          <div style="overflow-x:auto;">
+            <table class="calendar-table" dir="ltr">
+              <thead>
+                <tr>
+                  <th>Month</th>
+                  <th>Teaching Days</th>
+                  <th>Official Holidays / Exams</th>
+                  <th>Assigned Sunrise Units</th>
+                </tr>
+              </thead>
+              <tbody id="calendar-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 3 -->
+    <section id="slide-3" class="card hidden" dir="ltr">
+      <div class="section-top-row no-print">
+        <div class="section-header">
+          <span class="step-pill secondary">Slide 3</span>
+          <h2>45-Minute Smart Lesson Plan</h2>
+        </div>
+        <button type="button" class="btn btn-sm btn-outline" onclick="goToSlide(2)">← Back to Slide 2</button>
+      </div>
+
+      <div class="plan-top-controls no-print">
+        <div class="time-date-grid">
+          <div class="mini-field"><label>Total Time</label><input id="ctrl-total-time" type="text" value="45 minutes" oninput="syncPlanHeader()" /></div>
+          <div class="mini-field"><label>Date</label><input id="ctrl-date" type="text" value="30 / 11 / 2026" oninput="syncPlanHeader()" /></div>
+          <div class="mini-field"><label id="lbl-ctrl-s1">Stage 1 (min)</label><input id="ctrl-t-1" type="text" value="7 mins" oninput="syncStageTimes()" /></div>
+          <div class="mini-field"><label id="lbl-ctrl-s2">Stage 2 (min)</label><input id="ctrl-t-2" type="text" value="15 mins" oninput="syncStageTimes()" /></div>
+          <div class="mini-field"><label id="lbl-ctrl-s3">Stage 3 (min)</label><input id="ctrl-t-3" type="text" value="15 mins" oninput="syncStageTimes()" /></div>
+          <div class="mini-field"><label id="lbl-ctrl-s4">Stage 4 (min)</label><input id="ctrl-t-4" type="text" value="8 mins" oninput="syncStageTimes()" /></div>
+        </div>
+
+        <div class="plan-actions">
+          <button type="button" class="btn btn-primary" onclick="window.print()">Print</button>
+          <button type="button" class="btn btn-secondary" onclick="sharePlan()">Share Plan</button>
+        </div>
+      </div>
+
+      <div id="printable-plan" class="plan-sheet">
+        <div class="plan-banner">
+          <h2 id="plan-sheet-heading">Lesson Plan — Sunrise Curriculum</h2>
+          <span id="plan-stage-tag" class="plan-tag">Stage 1–6</span>
+        </div>
+
+        <div class="meta-grid">
+          <div class="meta-item"><strong>School's name:</strong> <span contenteditable="true" id="plan-school" class="editable-blank" oninput="saveTeacherMemory()"></span></div>
+          <div class="meta-item"><strong>Teacher in charge:</strong> <span contenteditable="true" id="plan-teacher" class="editable-blank" oninput="saveTeacherMemory()"></span></div>
+          <div class="meta-item"><strong>Grade:</strong> <span contenteditable="true" id="plan-grade">Grade 1</span></div>
+          <div class="meta-item"><strong>Unit / Lesson:</strong> <span contenteditable="true" id="plan-unit-lesson">Unit 1 — Lesson 1</span></div>
+          <div class="meta-item"><strong>Time:</strong> <span contenteditable="true" id="plan-time">45 minutes</span></div>
+          <div class="meta-item"><strong>Date:</strong> <span contenteditable="true" id="plan-date">30 / 11 / 2026</span></div>
+        </div>
+
+        <div class="aim-materials-box">
+          <p><strong>Aim:</strong> <span contenteditable="true" id="plan-aim"></span></p>
+          <p><strong>Materials:</strong> <span contenteditable="true" id="plan-materials"></span></p>
+        </div>
+
+        <table class="stages-table">
+          <thead>
+            <tr>
+              <th style="width: 24%;">Lesson Stage</th>
+              <th style="width: 60%;">Instruction in the S.B / A.B / T.B</th>
+              <th style="width: 16%;">Time</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong id="stage-name-1" contenteditable="true">Warm-up &amp; Visual Hook</strong></td>
+              <td id="cell-inst-1" contenteditable="true"></td>
+              <td id="cell-t-1" contenteditable="true">7 mins</td>
+            </tr>
+            <tr>
+              <td><strong id="stage-name-2" contenteditable="true">Listen, Point &amp; Say</strong></td>
+              <td id="cell-inst-2" contenteditable="true"></td>
+              <td id="cell-t-2" contenteditable="true">15 mins</td>
+            </tr>
+            <tr>
+              <td><strong id="stage-name-3" contenteditable="true">Guided Action &amp; Mini-Game</strong></td>
+              <td id="cell-inst-3" contenteditable="true"></td>
+              <td id="cell-t-3" contenteditable="true">15 mins</td>
+            </tr>
+            <tr>
+              <td><strong id="stage-name-4" contenteditable="true">Quick Wrap-up &amp; Check</strong></td>
+              <td id="cell-inst-4" contenteditable="true"></td>
+              <td id="cell-t-4" contenteditable="true">8 mins</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="single-line-note">
+          <strong>Note:</strong>
+          <input id="plan-note-line" type="text" maxlength="140" placeholder="Write a single-line note if needed..." />
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="app-footer no-print">
+    <p dir="ltr">© 2026 Yousif Najmadin — English Teachers books and Plans</p>
+  </footer>
+
+  <div id="owner-modal" class="modal-backdrop hidden" onclick="closeOwnerModal(event)">
+    <div class="modal-card" onclick="event.stopPropagation()">
+      <div class="modal-header">
+        <h3>Account Owner</h3>
+        <button type="button" class="btn btn-sm btn-outline" onclick="closeOwnerModal()">✕</button>
+      </div>
+      <div class="owner-profile" dir="ltr">
+        <img src="assets/owner.jpg" alt="Yousif Najmadin" class="owner-photo" onerror="this.style.display='none'" />
+        <div class="owner-details">
+          <h4>Yousif Najmadin</h4>
+          <p><strong>Phone:</strong> 9647723611999</p>
+          <p><strong>Email:</strong> yousif.najmadin.nk@gmail.com</p>
+          <p><strong>Location:</strong> Iraq-Kurdistan-Sulaymaniyah</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script>
+    const MEMORY_KEYS = {
+      school: "etbp_school_name_v1",
+      teacher: "etbp_teacher_name_v1",
+      aids: "etbp_custom_aids_v1",
+      calendar: "etbp_academic_calendar_v1"
+    };
+
+    const defaultAids = [
+      "Student Book",
+      "Activity Book",
+      "Teacher's Book",
+      "Flashcards",
+      "Sound track",
+      "Data show",
+      "Whiteboard",
+      "Pictures / Posters"
+    ];
+
+    const defaultCalendarRows = [
+      { month: "September", days: "12", holidays: "Start of Academic Year", units: "Welcome / Unit 1" },
+      { month: "October", days: "22", holidays: "Iraqi National Day (Oct 3)", units: "Unit 2 – Unit 4" },
+      { month: "November", days: "21", holidays: "Mid-term Assessment", units: "Unit 5 – Unit 7" },
+      { month: "December", days: "18", holidays: "Term 1 Exams", units: "Unit 8 – Unit 9" },
+      { month: "January", days: "15", holidays: "Mid-year Break", units: "Review / Term 2 Start" },
+      { month: "February", days: "20", holidays: "Regular Classes", units: "Unit 10 – Unit 12" },
+      { month: "March", days: "14", holidays: "Newroz Holidays", units: "Unit 13 – Unit 14" },
+      { month: "April", days: "21", holidays: "Eid Holiday", units: "Unit 15 – Unit 17" },
+      { month: "May", days: "16", holidays: "Final Exams", units: "Unit 18 & Final Review" }
+    ];
+
+    const state = {
+      lang: "ku",
+      currentSlide: 1,
+      stage: "1-6",
+      grade: "Grade 1",
+      booksByStage: {
+        "1-6": { SB: null, AB: null, TB: null },
+        "7-9": { SB: null, AB: null, TB: null },
+        "10-12": { SB: null, AB: null, TB: null }
+      },
+      allAids: [...defaultAids],
+      selectedAids: new Set(["Student Book", "Activity Book", "Teacher's Book", "Flashcards", "Sound track"]),
+      calendarRows: [...defaultCalendarRows]
+    };
+
+    const i18n = {
+      ku: {
+        dir: "rtl",
+        langBtn: "English",
+        brandSubtitle: "پرۆگرامی Sunrise • هەرێمی کوردستان",
+        shareApp: "هاوبەشکردنی بەرنامە",
+        slide1Badge: "سڵایدی ١",
+        slide1Title: "هەڵبژاردنی قۆناغی خوێندن",
+        slide1Desc: "قۆناغێک هەڵبژێرە بۆ کردنەوەی کتێبەکان و سیستەمی پلاندانانی Sunrise.",
+        stage_1_6: "پۆلی ١ تا ٦",
+        stage_7_9: "پۆلی ٧ تا ٩",
+        stage_10_12: "پۆلی ١٠ تا ١٢",
+        slide2Badge: "سڵایدی ٢",
+        backStage: "← گۆڕینی قۆناغ",
+        modeBooks: "Books (S.B / A.B / T.B)",
+        modePlan: "Plan (Teacher's Book)",
+        modeCalendar: "ساڵنامە و پلانی مانگانە",
+        upload: "بارکردن (PDF)",
+        view: "بینین",
+        readyStatus: "بارکراو و ئامادە",
+        emptyStatus: "ئامادە بۆ بارکردن",
+        lblGrade: "پۆل (Grade)",
+        lblMonth: "مانگی خوێندن (Month)",
+        lblUnit: "یەکە (Unit)",
+        lblLesson: "وانە (Lesson)",
+        lblPages: "ژمارەی پەڕە (Pages)",
+        noFileToast: "سەرەتا فایلێکی PDF یان وێنە بۆ ئەم کتێبە بار بکە.",
+        copiedToast: "لینک کۆپی کرا.",
+        savedCalToast: "ساڵنامە و پشووەکان پاشەکەوت کران."
+      },
+      en: {
+        dir: "ltr",
+        langBtn: "کوردی",
+        brandSubtitle: "Sunrise Curriculum • Kurdistan Region",
+        shareApp: "Share App",
+        slide1Badge: "Slide 1",
+        slide1Title: "Select Education Stage",
+        slide1Desc: "Choose a stage to access Sunrise books and the smart lesson planner.",
+        stage_1_6: "Grades 1 to 6",
+        stage_7_9: "Grades 7 to 9",
+        stage_10_12: "Grades 10 to 12",
+        slide2Badge: "Slide 2",
+        backStage: "← Change Stage",
+        modeBooks: "Books (S.B / A.B / T.B)",
+        modePlan: "Plan (Teacher's Book)",
+        modeCalendar: "Calendar & Monthly Plan",
+        upload: "Upload (PDF)",
+        view: "View",
+        readyStatus: "Uploaded & Ready",
+        emptyStatus: "Ready for Upload",
+        lblGrade: "Grade",
+        lblMonth: "Academic Month",
+        lblUnit: "Unit",
+        lblLesson: "Lesson",
+        lblPages: "Pages",
+        noFileToast: "Please upload a PDF or image file for this book first.",
+        copiedToast: "Link copied.",
+        savedCalToast: "Academic calendar and holidays saved."
+      }
+    };
+
+    function goToSlide(slideNum) {
+      state.currentSlide = slideNum;
+      document.getElementById("slide-1").classList.toggle("hidden", slideNum !== 1);
+      document.getElementById("slide-2").classList.toggle("hidden", slideNum !== 2);
+      document.getElementById("slide-3").classList.toggle("hidden", slideNum !== 3);
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function enterStage(stage) {
+      state.stage = stage;
+      updateSlide2Header();
+      populateGradesAndUnits();
+      renderBookStatuses();
+      closeViewer();
+      switchSlide2Mode("books");
+      goToSlide(2);
+    }
+
+    function updateSlide2Header() {
+      const stageText = state.lang === "ku" ? `قۆناغی ${state.stage}` : `Stage ${state.stage}`;
+      document.getElementById("slide2-title").textContent =
+        state.lang === "ku"
+          ? `${stageText} • کتێبەکان و پلاندانان`
+          : `${stageText} • Books & Lesson Planning`;
+      document.getElementById("stage-tb-heading").textContent =
+        `Teacher's Book (Stage ${state.stage})`;
+    }
+
+    function switchSlide2Mode(mode) {
+      document.getElementById("tab-books").classList.toggle("active", mode === "books");
+      document.getElementById("tab-plan").classList.toggle("active", mode === "plan");
+      document.getElementById("tab-calendar").classList.toggle("active", mode === "calendar");
+
+      document.getElementById("mode-books-panel").classList.toggle("hidden", mode !== "books");
+      document.getElementById("mode-plan-panel").classList.toggle("hidden", mode !== "plan");
+      document.getElementById("mode-calendar-panel").classList.toggle("hidden", mode !== "calendar");
+    }
+
+    function getGradesForStage(stage) {
+      if (stage === "1-6") return ["Grade 1", "Grade 2", "Grade 3", "Grade 4", "Grade 5", "Grade 6"];
+      if (stage === "7-9") return ["Grade 7", "Grade 8", "Grade 9"];
+      return ["Grade 10", "Grade 11", "Grade 12"];
+    }
+
+    function getUnitsForGrade(grade) {
+      if (grade === "Grade 10") {
+        return ["Welcome Unit", ...Array.from({ length: 10 }, (_, i) => `Unit ${i + 1}`)];
+      }
+      if (grade === "Grade 11" || grade === "Grade 12") {
+        return Array.from({ length: 8 }, (_, i) => `Unit ${i + 1}`);
+      }
+      const num = parseInt(grade.replace("Grade ", ""), 10);
+      if (num >= 7 && num <= 9) {
+        return ["Welcome Unit", ...Array.from({ length: 18 }, (_, i) => `Unit ${i + 1}`)];
+      }
+      return Array.from({ length: 18 }, (_, i) => `Unit ${i + 1}`);
+    }
+
+    function populateGradesAndUnits() {
+      const gradeSelect = document.getElementById("grade-select");
+      const grades = getGradesForStage(state.stage);
+      gradeSelect.innerHTML = grades.map((g) => `<option value="${g}">${g}</option>`).join("");
+      state.grade = grades[0];
+      onGradeChange();
+
+      const monthSelect = document.getElementById("month-select");
+      monthSelect.innerHTML = state.calendarRows
+        .map((r, idx) => `<option value="${idx}">${r.month} (${r.days} days — ${r.units})</option>`)
+        .join("");
+    }
+
+    function onGradeChange() {
+      const gradeSelect = document.getElementById("grade-select");
+      state.grade = gradeSelect.value;
+      const unitSelect = document.getElementById("unit-select");
+      const units = getUnitsForGrade(state.grade);
+      unitSelect.innerHTML = units.map((u) => `<option value="${u}">${u}</option>`).join("");
+    }
+
+    function onMonthChange() {
+      const idx = parseInt(document.getElementById("month-select").value, 10);
+      const row = state.calendarRows[idx];
+      if (!row) return;
+      const match = row.units.match(/Unit\s*\d+/i);
+      if (match) {
+        const unitSelect = document.getElementById("unit-select");
+        const target = match[0].replace(/\s+/g, " ");
+        for (const opt of unitSelect.options) {
+          if (opt.value.toLowerCase() === target.toLowerCase()) {
+            unitSelect.value = opt.value;
+            break;
+          }
+        }
+      }
+    }
+
+    function handleBookUpload(event, bookKey) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const url = URL.createObjectURL(file);
+      state.booksByStage[state.stage][bookKey] = { name: file.name, type: file.type, url };
+      renderBookStatuses();
+      showToast(`Stage ${state.stage} • ${bookKey}: ${file.name}`);
+
+      if (bookKey === "TB" && (file.type === "text/plain" || file.name.toLowerCase().endsWith(".txt"))) {
+        const reader = new FileReader();
+        reader.onload = (e) => {
+          document.getElementById("guide-text-input").value = e.target.result || "";
+        };
+        reader.readAsText(file);
+      }
+    }
+
+    function renderBookStatuses() {
+      const t = i18n[state.lang];
+      const stageBooks = state.booksByStage[state.stage];
+      ["SB", "AB", "TB"].forEach((key) => {
+        const el = document.getElementById(`status-${key}`);
+        if (!el) return;
+        if (stageBooks[key]) {
+          el.textContent = `${t.readyStatus} (${stageBooks[key].name})`;
+          el.classList.add("ready");
+        } else {
+          el.textContent = t.emptyStatus;
+          el.classList.remove("ready");
+        }
+      });
+
+      const tbPlanStatus = document.getElementById("tb-plan-status");
+      if (stageBooks.TB) {
+        tbPlanStatus.textContent = `Active Teacher's Book for Stage ${state.stage}: ${stageBooks.TB.name}`;
+      } else {
+        tbPlanStatus.textContent =
+          state.lang === "ku"
+            ? `ڕێبەری مامۆستای قۆناغی ${state.stage} ئامادەیە بۆ هەڵبژاردنی یەکە و وانە (دەتوانیت PDFیش بار بکەیت).`
+            : `Stage ${state.stage} Teacher's Book flow ready (you can also upload the stage T.B PDF).`;
+      }
+    }
+
+    function viewBook(bookKey, startDataShow) {
+      const book = state.booksByStage[state.stage][bookKey];
+      const viewerBox = document.getElementById("book-viewer-box");
+      const viewerTitle = document.getElementById("viewer-title");
+      const viewerContent = document.getElementById("viewer-content");
+
+      if (!book) {
+        showToast(i18n[state.lang].noFileToast);
+        return;
+      }
+
+      viewerTitle.textContent = `Stage ${state.stage} • ${bookKey} — ${book.name}`;
+      if (book.type.startsWith("image/")) {
+        viewerContent.innerHTML = `<img src="${book.url}" alt="${book.name}" />`;
+      } else {
+        viewerContent.innerHTML = `<iframe src="${book.url}" title="${book.name}"></iframe>`;
+      }
+
+      viewerBox.classList.remove("hidden");
+      viewerBox.classList.toggle("datashow-mode", Boolean(startDataShow));
+    }
+
+    function toggleDataShow() {
+      const viewerBox = document.getElementById("book-viewer-box");
+      viewerBox.classList.toggle("datashow-mode");
+    }
+
+    function closeViewer() {
+      const viewerBox = document.getElementById("book-viewer-box");
+      viewerBox.classList.add("hidden");
+      viewerBox.classList.remove("datashow-mode");
+    }
+
+    function renderAidChips() {
+      const container = document.getElementById("aids-chips");
+      container.innerHTML = state.allAids
+        .map((aid) => {
+          const isSelected = state.selectedAids.has(aid);
+          return `<button type="button" class="aid-chip ${isSelected ? "selected" : ""}" onclick="toggleAid('${aid.replace(/'/g, "\'")}')">${aid}</button>`;
+        })
+        .join("");
+    }
+
+    function toggleAid(aid) {
+      if (state.selectedAids.has(aid)) {
+        state.selectedAids.delete(aid);
+      } else {
+        state.selectedAids.add(aid);
+      }
+      renderAidChips();
+      syncMaterialsText();
+    }
+
+    function addCustomAid() {
+      const input = document.getElementById("new-aid-input");
+      const val = input.value.trim();
+      if (!val) return;
+      if (!state.allAids.includes(val)) {
+        state.allAids.push(val);
+      }
+      state.selectedAids.add(val);
+      input.value = "";
+      renderAidChips();
+      syncMaterialsText();
+      saveCustomAids();
+    }
+
+    function syncMaterialsText() {
+      const pages = document.getElementById("pages-input").value.trim();
+      const list = Array.from(state.selectedAids);
+      const base = list.length ? list.join(", ") : "Student Book, Activity Book, Teacher's Book";
+      document.getElementById("plan-materials").textContent = pages ? `${base} (${pages})` : base;
+    }
+
+    function getStageAdaptivePlan(stage, grade, unit, lesson, pages, guideNotes, monthInfo) {
+      const noteSnippet = guideNotes ? ` Teacher's Book focus: ${guideNotes}` : "";
+      const pageRef = pages ? ` (${pages})` : "";
+      const calContext = monthInfo ? ` [${monthInfo.month}: ${monthInfo.days} teaching days]` : "";
+
+      if (stage === "1-6") {
+        return {
+          aim: `To introduce and practice ${unit} (${lesson}) vocabulary and simple expressions with ${grade} learners using visual and audio cues.${calContext}`,
+          times: ["7 mins", "15 mins", "15 mins", "8 mins"],
+          stages: [
+            {
+              name: "Warm-up & Visual Hook",
+              inst: `Greet ${grade} students, review familiar words with flashcards/gestures, and introduce ${unit} (${lesson}) using the opening picture${pageRef}.${noteSnippet}`
+            },
+            {
+              name: "Listen, Point & Say",
+              inst: `Play the Sunrise sound track for ${unit} (${lesson}). Have students point to the pictures in the Student Book, listen carefully, and repeat key words chorally and individually.`
+            },
+            {
+              name: "Guided Action & Mini-Game",
+              inst: `Lead a lively TPR action or flashcard game from the Teacher's Book, then guide students through the matching/tracing tasks in the Activity Book${pageRef}.`
+            },
+            {
+              name: "Quick Wrap-up & Check",
+              inst: `Check student understanding with quick flashcard prompts, praise participation, and assign a short review task at home.`
+            }
+          ]
+        };
+      }
+
+      if (stage === "7-9") {
+        return {
+          aim: `To enable ${grade} students to understand and use the key vocabulary and grammar structures of ${unit} (${lesson}) in guided communication.${calContext}`,
+          times: ["6 mins", "15 mins", "14 mins", "10 mins"],
+          stages: [
+            {
+              name: "Context & Lead-in",
+              inst: `Connect ${unit} (${lesson}) to students' everyday experiences using opening questions and visuals${pageRef}.${noteSnippet}`
+            },
+            {
+              name: "Input & Language Focus",
+              inst: `Present target vocabulary and grammar rules from the Teacher's Book on the board; play the audio/reading text in the Student Book and clarify meaning and form.`
+            },
+            {
+              name: "Structured Practice (S.B & A.B)",
+              inst: `Have students complete the comprehension and language exercises in the Student Book and Activity Book${pageRef} individually and in pairs while monitoring accuracy.`
+            },
+            {
+              name: "Communication & Homework",
+              inst: `Organize a short pair dialogue or mini-task applying ${unit} (${lesson}) structures, review key points, and set Activity Book homework.`
+            }
+          ]
+        };
+      }
+
+      return {
+        aim: `To develop ${grade} students' analytical reading, academic vocabulary, and accurate grammatical application in ${unit} (${lesson}).${calContext}`,
+        times: ["6 mins", "16 mins", "13 mins", "10 mins"],
+        stages: [
+          {
+            name: "Topic Activation & Key Terms",
+            inst: `Activate background knowledge for ${unit} (${lesson}) through targeted discussion prompts and preview key academic terms${pageRef}.${noteSnippet}`
+          },
+          {
+            name: "Core Explanation (Text / Grammar)",
+            inst: `Guide ${grade} students through the core reading passage or grammar structure in the Student Book following the Teacher's Book analysis and board examples.`
+          },
+          {
+            name: "Exam-style & Guided Application",
+            inst: `Work through structured comprehension, vocabulary, and grammar transformation tasks in the Student Book and Activity Book${pageRef}, checking answers and exam tips.`
+          },
+          {
+            name: "Independent Output & Consolidation",
+            inst: `Assign a focused speaking or paragraph-writing response based on ${unit} (${lesson}), summarize key takeaways, and assign consolidation homework.`
+          }
+        ]
+      };
+    }
+
+    function generateAndOpenSlide3() {
+      const grade = document.getElementById("grade-select").value || state.grade;
+      const unit = document.getElementById("unit-select").value || "Unit 1";
+      const lesson = document.getElementById("lesson-input").value.trim() || "Lesson 1";
+      const pages = document.getElementById("pages-input").value.trim();
+      const guideNotes = document.getElementById("guide-text-input").value.trim();
+      const monthIdx = parseInt(document.getElementById("month-select").value || "0", 10);
+      const monthInfo = state.calendarRows[monthIdx];
+
+      const plan = getStageAdaptivePlan(state.stage, grade, unit, lesson, pages, guideNotes, monthInfo);
+
+      document.getElementById("plan-stage-tag").textContent = `Stage ${state.stage}`;
+      document.getElementById("plan-grade").textContent = grade;
+      document.getElementById("plan-unit-lesson").textContent = `${unit} — ${lesson}`;
+      document.getElementById("plan-aim").textContent = plan.aim;
+      syncMaterialsText();
+
+      for (let i = 0; i < 4; i++) {
+        const idx = i + 1;
+        document.getElementById(`stage-name-${idx}`).textContent = plan.stages[i].name;
+        document.getElementById(`cell-inst-${idx}`).textContent = plan.stages[i].inst;
+        document.getElementById(`cell-t-${idx}`).textContent = plan.times[i];
+        document.getElementById(`ctrl-t-${idx}`).value = plan.times[i];
+        document.getElementById(`lbl-ctrl-s${idx}`).textContent = `${plan.stages[i].name.split(" ")[0]} (min)`;
+      }
+
+      goToSlide(3);
+    }
+
+    function syncPlanHeader() {
+      document.getElementById("plan-time").textContent = document.getElementById("ctrl-total-time").value;
+      document.getElementById("plan-date").textContent = document.getElementById("ctrl-date").value;
+    }
+
+    function syncStageTimes() {
+      for (let i = 1; i <= 4; i++) {
+        document.getElementById(`cell-t-${i}`).textContent = document.getElementById(`ctrl-t-${i}`).value;
+      }
+    }
+
+    function loadTeacherMemory() {
+      try {
+        const savedSchool = localStorage.getItem(MEMORY_KEYS.school);
+        const savedTeacher = localStorage.getItem(MEMORY_KEYS.teacher);
+        if (savedSchool) document.getElementById("plan-school").textContent = savedSchool;
+        if (savedTeacher) document.getElementById("plan-teacher").textContent = savedTeacher;
+
+        const savedAids = JSON.parse(localStorage.getItem(MEMORY_KEYS.aids) || "[]");
+        if (Array.isArray(savedAids)) {
+          savedAids.forEach((a) => {
+            if (a && !state.allAids.includes(a)) state.allAids.push(a);
+          });
+        }
+
+        const savedCal = JSON.parse(localStorage.getItem(MEMORY_KEYS.calendar) || "null");
+        if (Array.isArray(savedCal) && savedCal.length) {
+          state.calendarRows = savedCal;
+        }
+      } catch (_) {}
+    }
+
+    function saveTeacherMemory() {
+      try {
+        localStorage.setItem(MEMORY_KEYS.school, document.getElementById("plan-school").textContent.trim());
+        localStorage.setItem(MEMORY_KEYS.teacher, document.getElementById("plan-teacher").textContent.trim());
+      } catch (_) {}
+    }
+
+    function saveCustomAids() {
+      try {
+        const customOnly = state.allAids.filter((a) => !defaultAids.includes(a));
+        localStorage.setItem(MEMORY_KEYS.aids, JSON.stringify(customOnly));
+      } catch (_) {}
+    }
+
+    function renderCalendarTable() {
+      const tbody = document.getElementById("calendar-tbody");
+      tbody.innerHTML = state.calendarRows
+        .map(
+          (row, idx) => `
+          <tr>
+            <td><strong>${row.month}</strong></td>
+            <td><input type="text" value="${row.days}" onchange="updateCalendarRow(${idx}, 'days', this.value)" /></td>
+            <td><input type="text" value="${row.holidays}" onchange="updateCalendarRow(${idx}, 'holidays', this.value)" /></td>
+            <td><input type="text" value="${row.units}" onchange="updateCalendarRow(${idx}, 'units', this.value)" /></td>
+          </tr>`
+        )
+        .join("");
+    }
+
+    function updateCalendarRow(idx, field, val) {
+      if (state.calendarRows[idx]) {
+        state.calendarRows[idx][field] = val;
+      }
+    }
+
+    function saveCalendarData() {
+      try {
+        localStorage.setItem(MEMORY_KEYS.calendar, JSON.stringify(state.calendarRows));
+        populateGradesAndUnits();
+        showToast(i18n[state.lang].savedCalToast);
+      } catch (_) {}
+    }
+
+    function toggleLanguage() {
+      state.lang = state.lang === "ku" ? "en" : "ku";
+      applyLanguage();
+    }
+
+    function applyLanguage() {
+      const t = i18n[state.lang];
+      document.documentElement.lang = state.lang === "ku" ? "ku" : "en";
+      document.documentElement.dir = t.dir;
+
+      document.getElementById("lang-toggle-btn").textContent = t.langBtn;
+      document.getElementById("brand-subtitle").textContent = t.brandSubtitle;
+      document.getElementById("share-app-btn").textContent = t.shareApp;
+      document.getElementById("slide1-badge").textContent = t.slide1Badge;
+      document.getElementById("slide1-title").textContent = t.slide1Title;
+      document.getElementById("slide1-desc").textContent = t.slide1Desc;
+      document.getElementById("slide2-badge").textContent = t.slide2Badge;
+      document.getElementById("back-stage-btn").textContent = t.backStage;
+      document.getElementById("lbl-grade").textContent = t.lblGrade;
+      document.getElementById("lbl-month").textContent = t.lblMonth;
+      document.getElementById("lbl-unit").textContent = t.lblUnit;
+      document.getElementById("lbl-lesson").textContent = t.lblLesson;
+      document.getElementById("lbl-pages").textContent = t.lblPages;
+
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.getAttribute("data-i18n");
+        if (t[key]) el.textContent = t[key];
+      });
+
+      document.querySelectorAll(".txt-upload").forEach((el) => (el.textContent = t.upload));
+      document.querySelectorAll(".txt-view").forEach((el) => (el.textContent = t.view));
+
+      updateSlide2Header();
+      renderBookStatuses();
+    }
+
+    function openOwnerModal() {
+      document.getElementById("owner-modal").classList.remove("hidden");
+    }
+
+    function closeOwnerModal(event) {
+      if (!event || event.target.id === "owner-modal") {
+        document.getElementById("owner-modal").classList.add("hidden");
+      }
+    }
+
+    async function shareApp() {
+      try {
+        if (navigator.share) {
+          await navigator.share({
+            title: "English Teachers books and Plans",
+            text: "English Teachers books and Plans — Sunrise Curriculum",
+            url: window.location.href
+          });
+        } else if (navigator.clipboard) {
+          await navigator.clipboard.writeText(window.location.href);
+          showToast(i18n[state.lang].copiedToast);
+        }
+      } catch (_) {}
+    }
+
+    async function sharePlan() {
+      const grade = document.getElementById("plan-grade").textContent;
+      const unitLesson = document.getElementById("plan-unit-lesson").textContent;
+      const date = document.getElementById("plan-date").textContent;
+      const time = document.getElementById("plan-time").textContent;
+      const text = `Lesson Plan (${grade} - ${unitLesson}) | Time: ${time} | Date: ${date}`;
+      try {
+        if (navigator.share) {
+          await navigator.share({ title: "Sunrise Lesson Plan", text });
+        } else if (navigator.clipboard) {
+          await navigator.clipboard.writeText(text);
+          showToast(i18n[state.lang].copiedToast);
+        }
+      } catch (_) {}
+    }
+
+    function showToast(message) {
+      const toast = document.getElementById("toast");
+      toast.textContent = message;
+      toast.classList.remove("hidden");
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => {
+        toast.classList.add("hidden");
+      }, 2600);
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      loadTeacherMemory();
+      renderAidChips();
+      renderCalendarTable();
+      populateGradesAndUnits();
+      applyLanguage();
+      goToSlide(1);
+    });
+  </script>
+</body>
+</html>
